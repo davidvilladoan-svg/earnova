@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EARNOVA helps people discover online work, remote jobs and practical earning opportunities.">
+  <title>EARNOVA — Work. Earn. Grow.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="EARNOVA home">
+      <span class="brand-mark">E</span><span>EARN<span class="brand-green">OVA</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#opportunities">Opportunities</a>
+      <a href="#how">How it works</a>
+      <a href="#employers">For employers</a>
+      <a href="#safety">Stay safe</a>
+    </nav>
+    <a class="nav-cta" href="#opportunities">Explore opportunities <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> A new way to find opportunities</div>
+        <h1>Find your next<br><span>way to earn.</span></h1>
+        <p class="hero-text">Discover remote work, freelance projects and online opportunities from one simple place. Start with what you can do, and grow from there.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#opportunities">Explore opportunities <span>→</span></a>
+          <a class="button button-quiet" href="#how">How it works</a>
+        </div>
+        <div class="hero-note"><span class="check">✓</span> Free to browse · Built for Africa · Opportunity first</div>
+      </div>
+      <div class="hero-art" aria-label="EARNOVA growth illustration">
+        <div class="art-glow"></div>
+        <div class="art-card card-back"></div>
+        <div class="art-card card-front">
+          <div class="mini-top"><span>YOUR NEXT MOVE</span><span class="mini-dot">•••</span></div>
+          <div class="growth-icon"><i></i><i></i><i></i><b>↗</b></div>
+          <div class="art-line"></div>
+          <div class="art-caption">Small steps.<br><strong>New possibilities.</strong></div>
+          <div class="art-pill">WORK • EARN • GROW</div>
+        </div>
+        <div class="floating-tag tag-one">✦ Keep growing</div>
+        <div class="floating-tag tag-two"><span>●</span> Your next opportunity</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>BUILT FOR PEOPLE READY TO GROW</span>
+      <div><b>01</b> Find opportunities</div><div><b>02</b> Check the details</div><div><b>03</b> Apply directly</div>
+    </section>
+
+    <section class="section opportunities" id="opportunities">
+      <div class="section-heading">
+        <div><div class="eyebrow">EXPLORE EARNOVA</div><h2>Opportunities to<br>move you forward.</h2></div>
+        <p>Browse different ways to build experience and earn. Listings shown below are sample categories for the first website preview, not verified live vacancies.</p>
+      </div>
+      <div class="filter-row">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search opportunities..." aria-label="Search opportunities"></label>
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="all">All categories</option><option value="Remote work">Remote work</option><option value="Freelance">Freelance</option><option value="Microtasks">Microtasks</option><option value="Learning">Learning</option>
+        </select>
+      </div>
+      <div class="job-grid" id="jobGrid">
+        <article class="job-card" data-category="Remote work" data-search="customer support remote communication">
+          <div class="job-top"><span class="job-icon">✳</span><span class="tag">REMOTE WORK</span></div>
+          <h3>Customer support</h3><p>Explore roles helping customers through chat, email or phone.</p><div class="job-foot"><span>Communication</span><a href="#how">Learn more ↗</a></div>
+        </article>
+        <article class="job-card" data-category="Freelance" data-search="graphic design creative freelance">
+          <div class="job-top"><span class="job-icon">✎</span><span class="tag">FREELANCE</span></div>
+          <h3>Graphic design</h3><p>Find project-based work creating graphics and visual content.</p><div class="job-foot"><span>Creative skills</span><a href="#how">Learn more ↗</a></div>
+        </article>
+        <article class="job-card" data-category="Microtasks" data-search="data entry research microtasks">
+          <div class="job-top"><span class="job-icon">▦</span><span class="tag">MICROTASKS</span></div>
+          <h3>Data and research tasks</h3><p>Discover task-based opportunities such as data labelling and research.</p><div class="job-foot"><span>Detail focused</span><a href="#how">Learn more ↗</a></div>
+        </article>
+        <article class="job-card" data-category="Remote work" data-search="virtual assistant admin remote">
+          <div class="job-top"><span class="job-icon">◈</span><span class="tag">REMOTE WORK</span></div>
+          <h3>Virtual assistance</h3><p>Explore administrative support, scheduling and online organisation.</p><div class="job-foot"><span>Organisation</span><a href="#how">Learn more ↗</a></div>
+        </article>
+        <article class="job-card" data-category="Freelance" data-search="writing editing content freelance">
+          <div class="job-top"><span class="job-icon">✧</span><span class="tag">FREELANCE</span></div>
+          <h3>Writing and editing</h3><p>Look for content writing, proofreading and editing projects.</p><div class="job-foot"><span>Writing skills</span><a href="#how">Learn more ↗</a></div>
+        </article>
+        <article class="job-card" data-category="Learning" data-search="digital skills training learning">
+          <div class="job-top"><span class="job-icon">↗</span><span class="tag">LEARNING</span></div>
+          <h3>Build digital skills</h3><p>Find learning resources that can help you prepare for online work.</p><div class="job-foot"><span>Start learning</span><a href="#how">Learn more ↗</a></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No matching categories found. Try another search.</p>
+      <div class="preview-notice"><strong>Preview notice:</strong> These are example opportunity categories, not current job offers. Before launch, add real listings with the employer, source link, location, pay details and date checked.</div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-heading light-heading"><div><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Your next step<br>starts here.</h2></div><p>EARNOVA is designed to make discovering opportunities clearer. Always check the original listing and requirements before applying.</p></div>
+      <div class="steps">
+        <div class="step"><span>01</span><h3>Explore</h3><p>Browse work categories that match your interests and skills.</p></div>
+        <div class="step"><span>02</span><h3>Verify</h3><p>Review the company, job details, payment terms and application link.</p></div>
+        <div class="step"><span>03</span><h3>Apply</h3><p>Apply through the employer's official website or trusted platform.</p></div>
+      </div>
+    </section>
+
+    <section class="employer-section" id="employers">
+      <div class="employer-copy"><div class="eyebrow">FOR ORGANISATIONS</div><h2>Looking for people<br>with potential?</h2><p>Connect your opportunities with people who are ready to learn, contribute and grow.</p><a class="button button-dark" href="mailto:hello@earnova.example?subject=EARNOVA%20employer%20enquiry">Discuss a listing <span>→</span></a></div>
+      <div class="employer-stamp"><span>GOOD WORK</span><strong>STARTS<br>WITH A<br>CHANCE.</strong><i>✳</i></div>
+    </section>
+
+    <section class="safety-section" id="safety">
+      <div class="safety-icon">!</div><div><div class="eyebrow">YOUR SAFETY MATTERS</div><h2>Never pay to get a job.</h2><p>Be careful with anyone promising guaranteed income or asking for registration fees, passwords, PINs or upfront payments. Verify employers independently and never share mobile money or bank security codes.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">E</span><span>EARN<span class="brand-green">OVA</span></span></a>
+    <p>Opportunity starts here.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> EARNOVA. All rights reserved.</span><span>Work · Earn · Grow</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
